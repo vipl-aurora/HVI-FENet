@@ -1,0 +1,3 @@
+# Optional dataset preparation dependencies; training dependencies are separate.
+requests>=2.25
+beautifulsoup4>=4.9

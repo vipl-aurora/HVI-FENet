@@ -1,0 +1,9 @@
+torch
+torchvision
+numpy
+Pillow
+opencv-python
+scipy
+tqdm
+huggingface_hub
+lpips==0.1.4
