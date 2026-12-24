@@ -112,4 +112,4 @@ python infer.py --checkpoint weights/lolv1/best.pth --input_dir path/to/images -
 
 HVI-FENet builds on the HVI color transformation and dual-branch backbone introduced by HVI-CIDNet. [HVI-CIDNet](https://github.com/Fediory/HVI-CIDNet)
 
-我们感谢 HVI-CIDNet 作者的开源贡献。
+We thank the authors of HVI-CIDNet for their open-source contributions.
